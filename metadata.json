@@ -1,0 +1,6 @@
+{
+  "name": "抖音生日运势直播助手",
+  "description": "一个为抖音直播间设计的生日打分及运势展示工具。支持实时分数计算、历史记录滚动，并利用 Gemini AI 生成独特的每日运势解读。设计精美，适合直接投屏直播。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
